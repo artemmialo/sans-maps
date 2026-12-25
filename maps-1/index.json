@@ -1,0 +1,231 @@
+{
+ "format": 1,
+ "stopped": false,
+ "maps": [
+  {
+   "id": "cherkasy",
+   "date": 20261221,
+   "file": "cherkasy-20261221.bin.xz",
+   "bytes": 8196320,
+   "sha256": "981bf2cef27233d027ffa1822865b0b2e177d6e710eaba623d2081e29fa216c0",
+   "unpackedBytes": 22343092,
+   "unpackedSha256": "6e2701934dc09fcd5db418887e3d81113880af7fa5e5925945e61de9b96bf9cd"
+  },
+  {
+   "id": "chernihiv",
+   "date": 20261221,
+   "file": "chernihiv-20261221.bin.xz",
+   "bytes": 8117240,
+   "sha256": "253431db765dafa7664b85fe2c2c7f3e389ea34d17d2263de4774aa1a34462ae",
+   "unpackedBytes": 22397884,
+   "unpackedSha256": "14a7c1e7a1f48f0b19310e6b7fb2cb1be8acfa9d8d06da069547081942907e38"
+  },
+  {
+   "id": "chernivtsi",
+   "date": 20261221,
+   "file": "chernivtsi-20261221.bin.xz",
+   "bytes": 7330380,
+   "sha256": "bfca74364b1fccd7ec17ede64ba551aeb16645fd75af02051534ee2af08fae65",
+   "unpackedBytes": 19880532,
+   "unpackedSha256": "067d34608b3112d9d6c08a380314ef897fbb5d457870bb6a179cab0029b60f3b"
+  },
+  {
+   "id": "crimea",
+   "date": 20261221,
+   "file": "crimea-20261221.bin.xz",
+   "bytes": 11152440,
+   "sha256": "1d06ec7b57c28d65054480d20d4c4f52ea9ba3b2da41a0f450373b1d6e58d4ff",
+   "unpackedBytes": 32760924,
+   "unpackedSha256": "47ff58ec30cc7990ae81abc9277698e85dca901fa8a65b59bb36e88d0a92dea4"
+  },
+  {
+   "id": "dnipropetrovsk",
+   "date": 20261221,
+   "file": "dnipropetrovsk-20261221.bin.xz",
+   "bytes": 14204868,
+   "sha256": "5fa1cd8c101a736fa01099e252f7ee16630e21d904a1a0792c8a934d6e9f2289",
+   "unpackedBytes": 40967996,
+   "unpackedSha256": "a65734e67994468882ff14fb92a1ccd361bdcbf9a80aaec521bcaa287943ef7e"
+  },
+  {
+   "id": "donetsk",
+   "date": 20261221,
+   "file": "donetsk-20261221.bin.xz",
+   "bytes": 15275264,
+   "sha256": "805ae87c5c5b126d741b6f1f0fe47286152df33ecadb9486703e2503f4628d27",
+   "unpackedBytes": 46283396,
+   "unpackedSha256": "d4e0aa61203ff5be39678a0af6fd11872feeea873fa044d3dfba60f85d9e34b8"
+  },
+  {
+   "id": "ivano-frankivsk",
+   "date": 20261221,
+   "file": "ivano-frankivsk-20261221.bin.xz",
+   "bytes": 10075720,
+   "sha256": "b6350359c66aa3f0882e47462e03ae60b155fb1ce992757bd93f8237de84b3bb",
+   "unpackedBytes": 27342796,
+   "unpackedSha256": "2b9ad691d6d94018e0a02ca7e151c2b3a9e740af3d7d995f28b2b3198fe46d6a"
+  },
+  {
+   "id": "kharkiv",
+   "date": 20261221,
+   "file": "kharkiv-20261221.bin.xz",
+   "bytes": 13619552,
+   "sha256": "2619c2d460abcaf6e640f63f779a5af6ff4550fc860c422b107c2e1789faac09",
+   "unpackedBytes": 39195376,
+   "unpackedSha256": "d1806dea8f36dc25cb63b15c1e11e9cbf1c84cd8a0d7d24373bc99a769662d9f"
+  },
+  {
+   "id": "kherson",
+   "date": 20261221,
+   "file": "kherson-20261221.bin.xz",
+   "bytes": 3513848,
+   "sha256": "f1cc66c825087458da8b4bdf0162736483afd4d70329fb8a0f3f0774d3267df1",
+   "unpackedBytes": 9931788,
+   "unpackedSha256": "8a7d1823f202b404baaf09a60b6dcb31f064dea856296d67af7a1b3b90feb09b"
+  },
+  {
+   "id": "khmelnytskyi",
+   "date": 20261221,
+   "file": "khmelnytskyi-20261221.bin.xz",
+   "bytes": 7957696,
+   "sha256": "a7b2fe31a355552819cbe15d08377040e24a538be1933dfe0d2a7fbec0c8ef34",
+   "unpackedBytes": 21906488,
+   "unpackedSha256": "b0b40657b1efcf08a500563c67627ef9bbda096976b0c2b3b13a746c0cd5a6ba"
+  },
+  {
+   "id": "kirovohrad",
+   "date": 20261221,
+   "file": "kirovohrad-20261221.bin.xz",
+   "bytes": 6247528,
+   "sha256": "6c0e76437bdbc33de30dc78f352386debb31cab9f0de0ebcd5038dd16d32fef1",
+   "unpackedBytes": 17396432,
+   "unpackedSha256": "e52344a6ad19aa45b6bc7fe92a2c2144c955397d97ba001d66d5659847ae421d"
+  },
+  {
+   "id": "kyiv",
+   "date": 20261221,
+   "file": "kyiv-20261221.bin.xz",
+   "bytes": 19372556,
+   "sha256": "0494f0a44a4515015e6d6909382b57ba478caba0e8944cac2fd0c50be6a66edb",
+   "unpackedBytes": 55596820,
+   "unpackedSha256": "8f46c09321cb2ce046f490409630aa139359f379f957519116acd2fe05380123"
+  },
+  {
+   "id": "luhansk",
+   "date": 20261221,
+   "file": "luhansk-20261221.bin.xz",
+   "bytes": 9403132,
+   "sha256": "500bb03414b0595347d2b7ded76ac086c331637c57435aa0cd6fa4814fe6fed0",
+   "unpackedBytes": 26818060,
+   "unpackedSha256": "be1f6a5b946ce62d0d964d0b87864a3b090a238daf6b3c83f2bcc225ef371097"
+  },
+  {
+   "id": "lviv",
+   "date": 20261221,
+   "file": "lviv-20261221.bin.xz",
+   "bytes": 16144100,
+   "sha256": "8131b6457eeb264f57aefb4ac9a8bf2b26c7392f4e0bca07bcedcd536d07ccad",
+   "unpackedBytes": 45324152,
+   "unpackedSha256": "5fcec86514ea2921471dc7863fa88a2093d905d4543e6b26d5f5f088bcc367a2"
+  },
+  {
+   "id": "mykolaiv",
+   "date": 20261221,
+   "file": "mykolaiv-20261221.bin.xz",
+   "bytes": 6037084,
+   "sha256": "8476f5abaabf9cd5f02547195d33d2cca45733e4836f4a8521371483026dfedf",
+   "unpackedBytes": 16736784,
+   "unpackedSha256": "5d1f6c36d429171bca1d5dfc78b6cb4c0ffe303f1efb9ed910bb85525b57a8e4"
+  },
+  {
+   "id": "odesa",
+   "date": 20261221,
+   "file": "odesa-20261221.bin.xz",
+   "bytes": 10370156,
+   "sha256": "d97a5de68520751f25197e9e976bdb3eaa62042dbb0ea0f84e612bfe7d25daa8",
+   "unpackedBytes": 29025016,
+   "unpackedSha256": "94c4e1138d7751eeef340cfd57f926b3f7d1cca790fdb8c873f7674aa923c252"
+  },
+  {
+   "id": "poltava",
+   "date": 20261221,
+   "file": "poltava-20261221.bin.xz",
+   "bytes": 8487480,
+   "sha256": "3b38506a8c12cba6633aea51342fdcdabcf3c507ea1348baa6e777bfb3e09cd2",
+   "unpackedBytes": 22974540,
+   "unpackedSha256": "c4557495f2005aa2832f56a89db36ec4cc4573aa1435494f90dee22b243e6680"
+  },
+  {
+   "id": "rivne",
+   "date": 20261221,
+   "file": "rivne-20261221.bin.xz",
+   "bytes": 5846704,
+   "sha256": "ec7bb4fa6e7c90604f5240660b651e0d8519d87209ae76e296d06959c5f8fc6f",
+   "unpackedBytes": 16120804,
+   "unpackedSha256": "3a1d97ac21f6f9bab0044e4cc9e99411b1ade6d0cd8ab6365aedc263d2e45235"
+  },
+  {
+   "id": "sumy",
+   "date": 20261221,
+   "file": "sumy-20261221.bin.xz",
+   "bytes": 6123856,
+   "sha256": "111239ed7993e3fc4be13526d65cfe3a15cebd2c4ea5af0dc4a2d5e00a020540",
+   "unpackedBytes": 15998764,
+   "unpackedSha256": "f4bd7f9924483ab35e9b1c7eed40233e3ea488c935032eb0c4e2ca8412a6b7ac"
+  },
+  {
+   "id": "ternopil",
+   "date": 20261221,
+   "file": "ternopil-20261221.bin.xz",
+   "bytes": 7106096,
+   "sha256": "1238bb4e5642dec59235c35152f1337b8bcecdc3ed7590861ab9a44b0bccf974",
+   "unpackedBytes": 19041504,
+   "unpackedSha256": "76727daf3272a4f0c30bcef8538f1f7b43bc33a913081e54f28423e0c6d52264"
+  },
+  {
+   "id": "vinnytsia",
+   "date": 20261221,
+   "file": "vinnytsia-20261221.bin.xz",
+   "bytes": 9501880,
+   "sha256": "19ab787d27df9ee11a1f9bbc07f116034901fb32e95bcfc109dc322d240faede",
+   "unpackedBytes": 25396424,
+   "unpackedSha256": "f59887596a05567f950a45c7b11c0a9f74ea2fc3417562a2d3a2b7ad549fa740"
+  },
+  {
+   "id": "volyn",
+   "date": 20261221,
+   "file": "volyn-20261221.bin.xz",
+   "bytes": 5974696,
+   "sha256": "b2d1168bd8f51c9c5b39f4bdeaf29704a7ce5360cd40ac3105949ab9c5132351",
+   "unpackedBytes": 16328928,
+   "unpackedSha256": "0476e5fdd5a6cbbf9e1135081ba12456688f7b829d438e4ff49662938509c9b3"
+  },
+  {
+   "id": "zakarpattia",
+   "date": 20261221,
+   "file": "zakarpattia-20261221.bin.xz",
+   "bytes": 9847476,
+   "sha256": "55de70d5a6aba1e3503d97a78d4a74b06d8187747b95b58218c757a7450fbdf5",
+   "unpackedBytes": 26359360,
+   "unpackedSha256": "1f2e45f3df41ab76eaec777d711b25d931e4e8cde6c22a9f368b098e83a490fd"
+  },
+  {
+   "id": "zaporizhzhia",
+   "date": 20261221,
+   "file": "zaporizhzhia-20261221.bin.xz",
+   "bytes": 5261304,
+   "sha256": "82eaa9e81967af1b0f729b9c2a72ffd75950e33ee28419a976920afb52f3ebc7",
+   "unpackedBytes": 14709856,
+   "unpackedSha256": "f019217b2e6b071ed9a44af67cd6a8069dca6fb3909826620a32d96169e5b38f"
+  },
+  {
+   "id": "zhytomyr",
+   "date": 20261221,
+   "file": "zhytomyr-20261221.bin.xz",
+   "bytes": 6590476,
+   "sha256": "efb6ae4ab45c5e86fcc25a4886163542d7b4a6b7accb98a1d93be6cbe2bf058e",
+   "unpackedBytes": 18256336,
+   "unpackedSha256": "b967612d16f49656fc6fb640f7af377b272845fd9d67b79ec6975b569bae9e97"
+  }
+ ]
+}
